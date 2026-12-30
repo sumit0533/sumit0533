@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**sumit0533/sumit0533** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sumit Sharma
+Data Analyst | Financial Analytics
+Turning data into insights and business decisions.
+Python
+SQL
+Power BI
+Excel
+Statistics
+APIs
 
-Here are some ideas to get you started:
+About me
+- PG Diploma in Data Analytics – C-DAC
+- Interested in financial markets and business intelligence.
+- Building end-to-end data analytics projects.
+- Exploring automation and cloud-based analytics.
+Featured projects
+- Financial Market Analysis
+- Indian Economic Data Dashboard
+- E-commerce Business Intelligence
+- Stock Market Data Pipeline
+Connect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn · GitHub
